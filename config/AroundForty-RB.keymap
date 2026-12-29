@@ -12,12 +12,6 @@
 
 / {
     combos {
-        compatible = "zmk,combos";
-
-        Escape {
-            bindings = <&kp ESCAPE>;
-            key-positions = <0 1>;
-        };
     };
 
     macros {
